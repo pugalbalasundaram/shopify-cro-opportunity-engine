@@ -1,3 +1,18 @@
+# Shopify CRO Opportunity Engine
+
+<img src="assets/banner.svg" alt="Shopify CRO Opportunity Engine" width="100%"/>
+
+A Next.js application for identifying conversion-rate optimisation opportunities for Shopify stores.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  Store[Shopify store data] --> App[Next.js application]
+  App --> Analysis[CRO opportunity analysis]
+  Analysis --> UI[Opportunities dashboard]
+```
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
